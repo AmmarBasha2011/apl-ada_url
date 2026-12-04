@@ -1,0 +1,20 @@
+{
+  "name": "ada_url",
+  "package": "ada-url",
+  "version": "1.0.0",
+  "title": "مكتبة ada_url — مكتبة ada_url للغة APL للغة APL",
+  "description": "مكتبة ada_url للغة APL. كلمات عربية للغة APL تلف حزمة ada_url.",
+  "entry": "ada_url_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ada-url"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ada_url"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ada_url"
+}
